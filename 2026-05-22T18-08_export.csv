@@ -1,0 +1,21 @@
+﻿Age,Gender,Systolic_BP,Cholesterol,Blood_Sugar,Treatment
+58,Female,181,High,234,Treatment Alpha
+71,Female,165,Normal,235,Treatment Alpha
+48,Female,153,Normal,152,Lifestyle Modification
+34,Male,134,High,205,Treatment Beta
+62,Male,179,Normal,178,Treatment Beta
+27,Male,160,High,134,Lifestyle Modification
+40,Male,140,High,155,Lifestyle Modification
+58,Female,199,Normal,214,Treatment Alpha
+77,Male,132,Normal,140,Lifestyle Modification
+38,Female,167,High,286,Treatment Alpha
+42,Female,132,High,114,Lifestyle Modification
+30,Male,113,High,201,Lifestyle Modification
+30,Male,120,Normal,105,Lifestyle Modification
+43,Male,147,High,139,Treatment Beta
+72,Male,119,High,228,Treatment Alpha
+55,Male,107,High,88,Lifestyle Modification
+59,Male,106,Normal,258,Treatment Beta
+43,Male,166,High,177,Treatment Beta
+22,Male,116,High,251,Treatment Beta
+41,Female,132,Normal,236,Lifestyle Modification
